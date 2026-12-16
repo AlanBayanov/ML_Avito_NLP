@@ -1,0 +1,48 @@
+
+# ==========================================
+# VIRTUAL ENVIRONMENTS
+# ==========================================
+
+venv/
+venvavito/
+.venv/
+env/
+ENV/
+
+# ==========================================
+# PYTHON CACHE
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ==========================================
+# PRIVATE DATASETS (CONVERSATIONS)
+# ==========================================
+
+train.csv
+val.csv
+test.csv
+
+# ==========================================
+# PRIVATE ERROR REPORTS WITH DIALOGUES
+# ==========================================
+
+oof_errors.csv
+oof_errors_sample.csv
+coverage_misses.csv
+val_errors.csv
+
+# These files may also be inside experiment folders
+**/oof_errors.csv
+**/oof_errors_sample.csv
+**/coverage_misses.csv
+**/val_errors.csv
+
+# ==========================================
+# SYSTEM FILES
+# ==========================================
+
+.DS_Store
+Thumbs.db

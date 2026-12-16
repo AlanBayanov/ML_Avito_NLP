@@ -1,0 +1,159 @@
+строим кандидатов...
+Loading weights:   0%|          | 0/55 [00:00<?, ?it/s]Loading weights: 100%|██████████| 55/55 [00:00<00:00, 2859.95it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: cointegrated/rubert-tiny2
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+считаем эмбеддинги для 36273 фрагментов (один раз, потом из кэша)...
+эмбеддинги подключены
+Loading weights:   0%|          | 0/55 [00:00<?, ?it/s]Loading weights: 100%|██████████| 55/55 [00:00<00:00, 10947.55it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: cointegrated/rubert-tiny2
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+BERT: устройство mps
+BERT: 28690 примеров, 3 фолда по 2 эпохи + финальная модель
+Loading weights:   0%|          | 0/55 [00:00<?, ?it/s]Loading weights: 100%|██████████| 55/55 [00:00<00:00, 16445.91it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: cointegrated/rubert-tiny2
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  BERT fold0: шаг 20/1190, loss 0.622, прошло 0.0 мин, осталось ~2.0 мин
+  BERT fold0: шаг 200/1190, loss 0.218, прошло 0.3 мин, осталось ~1.7 мин
+  BERT fold0: шаг 400/1190, loss 0.310, прошло 0.7 мин, осталось ~1.3 мин
+  BERT fold0: шаг 600/1190, loss 0.354, прошло 1.0 мин, осталось ~1.0 мин
+  BERT fold0: шаг 800/1190, loss 0.347, прошло 1.4 мин, осталось ~0.7 мин
+  BERT fold0: шаг 1000/1190, loss 0.289, прошло 1.7 мин, осталось ~0.3 мин
+Loading weights:   0%|          | 0/55 [00:00<?, ?it/s]Loading weights: 100%|██████████| 55/55 [00:00<00:00, 6612.21it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: cointegrated/rubert-tiny2
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  BERT fold1: шаг 20/1184, loss 0.622, прошло 0.0 мин, осталось ~2.0 мин
+  BERT fold1: шаг 200/1184, loss 0.400, прошло 0.3 мин, осталось ~1.7 мин
+  BERT fold1: шаг 400/1184, loss 0.142, прошло 0.7 мин, осталось ~1.4 мин
+  BERT fold1: шаг 600/1184, loss 0.153, прошло 1.1 мин, осталось ~1.1 мин
+  BERT fold1: шаг 800/1184, loss 0.166, прошло 1.5 мин, осталось ~0.7 мин
+  BERT fold1: шаг 1000/1184, loss 0.289, прошло 2.0 мин, осталось ~0.4 мин
+Loading weights:   0%|          | 0/55 [00:00<?, ?it/s]Loading weights: 100%|██████████| 55/55 [00:00<00:00, 6994.75it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: cointegrated/rubert-tiny2
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  BERT fold2: шаг 20/1216, loss 0.622, прошло 0.0 мин, осталось ~2.3 мин
+  BERT fold2: шаг 200/1216, loss 0.260, прошло 0.4 мин, осталось ~2.3 мин
+  BERT fold2: шаг 400/1216, loss 0.358, прошло 0.9 мин, осталось ~1.8 мин
+  BERT fold2: шаг 600/1216, loss 0.441, прошло 1.3 мин, осталось ~1.4 мин
+  BERT fold2: шаг 800/1216, loss 0.125, прошло 1.8 мин, осталось ~0.9 мин
+  BERT fold2: шаг 1000/1216, loss 0.286, прошло 2.3 мин, осталось ~0.5 мин
+  BERT fold2: шаг 1200/1216, loss 0.257, прошло 2.7 мин, осталось ~0.0 мин
+Loading weights:   0%|          | 0/55 [00:00<?, ?it/s]Loading weights: 100%|██████████| 55/55 [00:00<00:00, 6889.46it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: cointegrated/rubert-tiny2
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  BERT test: шаг 20/1794, loss 0.673, прошло 0.0 мин, осталось ~3.1 мин
+  BERT test: шаг 200/1794, loss 0.173, прошло 0.5 мин, осталось ~3.8 мин
+  BERT test: шаг 400/1794, loss 0.203, прошло 1.0 мин, осталось ~3.3 мин
+  BERT test: шаг 600/1794, loss 0.213, прошло 1.4 мин, осталось ~2.9 мин
+  BERT test: шаг 800/1794, loss 0.242, прошло 1.9 мин, осталось ~2.4 мин
+  BERT test: шаг 1000/1794, loss 0.372, прошло 2.4 мин, осталось ~1.9 мин
+  BERT test: шаг 1200/1794, loss 0.355, прошло 2.9 мин, осталось ~1.4 мин
+  BERT test: шаг 1400/1794, loss 0.087, прошло 3.4 мин, осталось ~0.9 мин
+  BERT test: шаг 1600/1794, loss 0.100, прошло 3.9 мин, осталось ~0.5 мин
+BERT-признак подключён
+[train] покрытие кандидатами (target != NONE): 0.9883; доля NONE: 0.659
+    Goods: пропущено 13 из 1921
+    Transport: пропущено 32 из 2958
+    Realty: пропущено 25 из 1339
+    Services: пропущено 9 из 560
+[val] покрытие кандидатами (target != NONE): 0.9889; доля NONE: 0.651
+    Goods: пропущено 1 из 315
+    Transport: пропущено 7 из 745
+    Realty: пропущено 4 из 157
+    Services: пропущено 2 из 47
+VAL (пороги подобраны на самом val, как в прошлых версиях): macro-F1 0.8653  (Goods=0.920, Transport=0.937, Realty=0.854, Services=0.750)
+деревьев: 414
+[train+val] покрытие кандидатами (target != NONE): 0.9884; доля NONE: 0.658
+    Goods: пропущено 14 из 2236
+    Transport: пропущено 39 из 3703
+    Realty: пропущено 29 из 1496
+    Services: пропущено 11 из 607
+  фолд 1/4 готов
+  фолд 2/4 готов
+  фолд 3/4 готов
+  фолд 4/4 готов
+CV по train+val (честная оценка): macro-F1 0.8491  (Goods=0.908, Transport=0.924, Realty=0.861, Services=0.703)
+rel=1.0, пороги={'Goods': 0.45, 'Transport': 0.30000000000000004, 'Realty': 0.4, 'Services': 0.30000000000000004}
+CV, второй этап (решение «есть цена / нет»): macro-F1 0.8514  (Goods=0.910, Transport=0.926, Realty=0.864, Services=0.706)
+итог: используем второй этап (пороги второго этапа: {'Goods': 0.3750000000000001, 'Transport': 0.40000000000000013, 'Realty': 0.40000000000000013, 'Services': 0.3750000000000001})
+готово: answer.csv (3349 строк; с ценой: 1219)
